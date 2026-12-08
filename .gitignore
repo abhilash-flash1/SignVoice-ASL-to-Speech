@@ -221,3 +221,46 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# SignVoice development and packaged output
+node_modules/
+/tauri-app/src-tauri/gen/
+/tauri-app/src-tauri/resources/
+*.exe
+*.msi
+*.dll
+*.pyd
+!/backend/signvoice-backend.spec
+!/tauri-app/frontend/src/lib/
+/tauri-app/frontend/.figma/make/*
+!/tauri-app/frontend/.figma/make/site.json
+
+# Private captures, derived training datasets and local weights
+/dataset/
+/data/*
+!/data/words/
+/data/words/*
+!/data/words/class_names.npy
+!/data/words/class_names_v2.npy
+/models/*
+!/models/README.md
+!/models/rf_model_normalized.pkl
+!/models/word_model_v2.h5
+/scripts/fonts/
+*.csv
+*.mp4
+*.avi
+*.mov
+*.webm
+*.zip
+*.pdf
+*.docx
+*.pptx
+/_archive/
+/_backups/
+/_staging/
+/.zcode/
+/.env.*
+*.pem
+*.key
+*.pfx

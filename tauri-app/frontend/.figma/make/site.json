@@ -1,0 +1,11 @@
+{
+  "title": "SignVoice",
+  "description": "SignVoice recognizes supported hand gestures and converts them to text and speech in a Windows desktop application.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "signvoice-tauri",
+  "version": "1.0.2",
+  "private": true,
+  "scripts": {
+    "dev": "cd frontend && pnpm dev",
+    "build": "cd frontend && pnpm build",
+    "tauri:dev": "cd tauri-app && cargo tauri dev",
+    "tauri:build": "cd tauri-app && cargo tauri build"
+  }
+}

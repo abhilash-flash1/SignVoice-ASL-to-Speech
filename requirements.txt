@@ -1,0 +1,10 @@
+# Windows x64, Python 3.12. Use only one OpenCV distribution.
+mediapipe==0.10.35
+opencv-contrib-python==5.0.0.93
+numpy==2.5.1
+scikit-learn==1.9.0
+joblib==1.5.3
+tensorflow==2.21.0
+keras==3.15.0
+h5py==3.14.0
+pyttsx3==2.99
